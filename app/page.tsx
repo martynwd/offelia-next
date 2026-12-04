@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { getAllCategories, getActiveSliders } from "@/lib/db";
 import { HomepageSlider } from "@/components/homepage-slider";
-import { Clock, Phone, CreditCard, Calendar } from "lucide-react";
+import { Clock, Phone, Calendar } from "lucide-react";
 import { CurrentDateTime } from "@/components/current-date-time";
 
 export default function Home() {
@@ -62,6 +62,7 @@ export default function Home() {
           </div>
 
           {/* Payment Info */}
+          {/*
           <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-6 border border-gray-200 dark:border-gray-700">
             <div className="flex items-start gap-4">
               <div className="p-4 bg-purple-100 dark:bg-purple-900/30 rounded-xl flex-shrink-0">
@@ -89,6 +90,7 @@ export default function Home() {
               </div>
             </div>
           </div>
+          */}
 
           {/* Price Update Info */}
           <div className="bg-gradient-to-br from-blue-50 to-purple-50 dark:from-blue-900/20 dark:to-purple-900/20 rounded-2xl shadow-lg p-6 border border-blue-200 dark:border-blue-800">
